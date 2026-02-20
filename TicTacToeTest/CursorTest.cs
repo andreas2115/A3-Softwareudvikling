@@ -23,25 +23,46 @@ public class CursorTest {
 
     [Test]
     public void MoveUpTest() {
-        // CODE HERE!
-        Assert.Fail();
+        while (cursor.position.Y > cursor.Min){
+            int oldPos = cursor.position.Y;
+            cursor.MoveUp();
+            Assert.That(cursor.position.Y, Is.EqualTo(oldPos - 1));
+        }
+        cursor.MoveUp();
+        Assert.That(cursor.position.Y, Is.EqualTo(cursor.Min));
     }
 
     [Test]
     public void MoveDownTest() {
-        // CODE HERE!
-        Assert.Fail();
+        while (cursor.position.Y < cursor.Max){
+            int oldPos = cursor.position.Y;
+            cursor.MoveDown();
+            Assert.That(cursor.position.Y, Is.EqualTo(oldPos + 1));
+        }
+        cursor.MoveDown();
+        Assert.That(cursor.position.Y, Is.EqualTo(cursor.Max));
     }
     
     [Test]
     public void MoveLeftTest() {
-        // CODE HERE!
-        Assert.Fail();
-    }
+        while (cursor.position.X > cursor.Min){
+            int oldPos = cursor.position.X;
+            cursor.MoveLeft();
+            Assert.That(cursor.position.X, Is.EqualTo(oldPos - 1));
+        }
+        cursor.MoveLeft();
+        Assert.That(cursor.position.X, Is.EqualTo(cursor.Min));
+    }        
+        
 
     [Test]
     public void MoveRightTest() {
-        // CODE HERE!
-        Assert.Fail();
+        while (cursor.position.X < cursor.Max){
+            int oldPos = cursor.position.X;
+            cursor.MoveRight();
+            Assert.That(cursor.position.X, Is.EqualTo(oldPos + 1));
+        }
+        cursor.MoveRight();
+        Assert.That(cursor.position.X, Is.EqualTo(cursor.Max));
     }   
 }

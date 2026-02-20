@@ -1,0 +1,14 @@
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/bin/Debug/net7.0/TicTacToe
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/bin/Debug/net7.0/TicTacToe.deps.json
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/bin/Debug/net7.0/TicTacToe.runtimeconfig.json
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/bin/Debug/net7.0/TicTacToe.dll
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/bin/Debug/net7.0/TicTacToe.pdb
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/obj/Debug/net7.0/TicTacToe.GeneratedMSBuildEditorConfig.editorconfig
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/obj/Debug/net7.0/TicTacToe.AssemblyInfoInputs.cache
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/obj/Debug/net7.0/TicTacToe.AssemblyInfo.cs
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/obj/Debug/net7.0/TicTacToe.csproj.CoreCompileInputs.cache
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/obj/Debug/net7.0/TicTacToe.dll
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/obj/Debug/net7.0/refint/TicTacToe.dll
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/obj/Debug/net7.0/TicTacToe.pdb
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/obj/Debug/net7.0/TicTacToe.genruntimeconfig.cache
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/TicTacToe/obj/Debug/net7.0/ref/TicTacToe.dll

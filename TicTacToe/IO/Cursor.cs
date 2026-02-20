@@ -9,7 +9,7 @@ using TicTacToe.Interfaces;
 /// </summary>
 public class Cursor : IPositionInput {
     
-    int min, max;
+    private int min, max;
     public Position position;
     private ICharToInputType charToInputType;
 
@@ -30,6 +30,18 @@ public class Cursor : IPositionInput {
     }
 
     /// <summary>
+    /// Creating a public get that makes it possible to read to max and min of the cursor.
+    /// Relevant for the test. 
+    /// </summary>
+    public int Min{
+        get { return min; }
+    }
+
+    public int Max{
+        get { return max; }
+    }
+
+    /// <summary>
     /// The Cursor object needs to know the size of board and how it should convert keyboard
     /// keys to an InputType.
     /// </summary>
@@ -40,7 +52,7 @@ public class Cursor : IPositionInput {
     public Cursor(int size, ICharToInputType charToInputType) {
         this.charToInputType = charToInputType;
 
-        X = Y = 0;
+        position = new Position(0, 0);
         min = 0;
         max = size - 1;
     }
@@ -49,32 +61,36 @@ public class Cursor : IPositionInput {
     /// Moves the cursor one position up.
     /// </summary>
     public void MoveUp() {
-        // CODE HERE!
-        throw new NotImplementedException();
+        if (Y > min){
+            Y--;
+        }
     }
 
     /// <summary>
     /// Moves the cursor one position down.
     /// </summary>
     public void MoveDown() {
-        // CODE HERE!
-        throw new NotImplementedException();
+        if(Y < max){
+            Y++;
+        }
     }
 
     /// <summary>
     /// Moves the cursor one position left.
     /// </summary>
     public void MoveLeft() {
-        // CODE HERE!
-        throw new NotImplementedException();
+        if (X > min){
+            X--;
+        }
     }
 
     /// <summary>
     /// Moves the cursor one position right.
     /// </summary>
     public void MoveRight() {
-        // CODE HERE!
-        throw new NotImplementedException();
+        if (X < max){
+            X++;
+        }
     }
 
     /// <summary>
@@ -95,8 +111,37 @@ public class Cursor : IPositionInput {
     /// False if the InputType was PerformMove else true.
     /// </returns>
     private bool MoveCursor(InputType inputType) {
-        // CODE HERE!
-        throw new NotImplementedException();
+        switch (inputType){
+            case InputType.Up:
+                MoveUp();
+                return true;
+
+            case InputType.Down:
+                MoveDown();
+                return true;
+
+            case InputType.Left:
+                MoveLeft();
+                return true;
+            
+            case InputType.Right:
+                MoveRight();
+                return true;
+            
+            case InputType.Exit:
+                Quit();
+                return true;
+            
+            case InputType.PerformMove:
+                return false;
+
+            case InputType.Undefined:
+                return true;
+                
+            default:
+                return true;
+        }
+        
     }
 
     /// <summary>

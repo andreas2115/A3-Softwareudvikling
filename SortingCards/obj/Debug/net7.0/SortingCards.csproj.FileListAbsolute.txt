@@ -1,0 +1,14 @@
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/bin/Debug/net7.0/SortingCards
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/bin/Debug/net7.0/SortingCards.deps.json
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/bin/Debug/net7.0/SortingCards.runtimeconfig.json
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/bin/Debug/net7.0/SortingCards.dll
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/bin/Debug/net7.0/SortingCards.pdb
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/obj/Debug/net7.0/SortingCards.GeneratedMSBuildEditorConfig.editorconfig
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/obj/Debug/net7.0/SortingCards.AssemblyInfoInputs.cache
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/obj/Debug/net7.0/SortingCards.AssemblyInfo.cs
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/obj/Debug/net7.0/SortingCards.csproj.CoreCompileInputs.cache
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/obj/Debug/net7.0/SortingCards.dll
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/obj/Debug/net7.0/refint/SortingCards.dll
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/obj/Debug/net7.0/SortingCards.pdb
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/obj/Debug/net7.0/SortingCards.genruntimeconfig.cache
+/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/SortingCards/obj/Debug/net7.0/ref/SortingCards.dll
