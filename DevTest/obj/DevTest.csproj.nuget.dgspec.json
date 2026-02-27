@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/DevTest/DevTest.csproj": {}
+    "/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/Devtest/DevTest.csproj": {}
   },
   "projects": {
-    "/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/DevTest/DevTest.csproj": {
+    "/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/Devtest/DevTest.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/DevTest/DevTest.csproj",
+        "projectUniqueName": "/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/Devtest/DevTest.csproj",
         "projectName": "DevTest",
-        "projectPath": "/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/DevTest/DevTest.csproj",
+        "projectPath": "/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/Devtest/DevTest.csproj",
         "packagesPath": "/Users/andreasneldeberg/.nuget/packages/",
-        "outputPath": "/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/DevTest/obj/",
+        "outputPath": "/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/Devtest/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/andreasneldeberg/.nuget/NuGet/NuGet.Config"

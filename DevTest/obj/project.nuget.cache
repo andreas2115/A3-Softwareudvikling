@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "2nz46zqNQRqHNoE74oXqWJJgsyUKNX5Y8svJg/LTbV5/yvFobLyN4CRSWwchLGSXImQYp/3OkI24WYIYsAAUxA==",
+  "dgSpecHash": "sbp67n7kQaD6wEXflZHJxZ0V2v6LkMRGy5KYFbqMV5tBk6vJRXcLf7NGT/tN0Nl43PuycVwl78hl2AQAmBaJRQ==",
   "success": true,
-  "projectFilePath": "/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/DevTest/DevTest.csproj",
+  "projectFilePath": "/Users/andreasneldeberg/Desktop/Softwareudvikling/a3-andreas2115/Devtest/DevTest.csproj",
   "expectedPackageFiles": [
     "/Users/andreasneldeberg/.nuget/packages/coverlet.collector/3.2.0/coverlet.collector.3.2.0.nupkg.sha512",
     "/Users/andreasneldeberg/.nuget/packages/microsoft.codecoverage/17.7.1/microsoft.codecoverage.17.7.1.nupkg.sha512",
